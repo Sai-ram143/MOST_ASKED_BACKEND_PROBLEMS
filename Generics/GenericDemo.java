@@ -1,0 +1,26 @@
+ /* Advantages :-
+ 
+ a) Type safe Object (No compilation warning)
+
+ b) Strict compile time checking (Type erasure)
+
+ c) No need of type casting */
+
+package Generics;
+import java.util.*;
+public class GenericDemo
+{
+public static void main(String[] args) 
+{
+		ArrayList<String> al = new ArrayList<>();  //Generic type
+		al.add("Ravi");
+		al.add("Ajay");
+		al.add("Vijay");		
+		
+        for(int i=0; i<al.size(); i++)
+		{
+		String name = al.get(i); //no type casting is required
+		System.out.println(name.toUpperCase());
+		}
+   }
+}
